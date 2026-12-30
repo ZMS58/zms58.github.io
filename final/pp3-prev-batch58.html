@@ -994,5 +994,9 @@ window.addEventListener('load', function () {
   setInterval(check, 60000);
 })();
 </script>
+<script>
+  window.goatcounter = { path: function (p) { return p.indexOf('/root') === 0 ? p : '/root' + p } };
+</script>
+<script data-goatcounter="https://zms58.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
